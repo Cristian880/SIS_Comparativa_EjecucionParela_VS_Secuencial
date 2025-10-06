@@ -1,0 +1,84 @@
+﻿@model Simulación_del_Funcionamiento_de_un_Monoprocesador.Models.ViewModeles.MonoprocesadorViewModel
+
+@{
+    ViewBag.Title = "Simulador Monoprocesador vs Paralelo";
+}
+
+<div class="container mt-4">
+    <div class="card">
+        <div class="card-header bg-primary text-white">
+            <h2 class="mb-0">Simulador: Secuencial vs Paralelo</h2>
+        </div>
+        <div class="card-body">
+
+            <div class="card mb-4">
+                <div class="card-header bg-light">
+                    <h4 class="mb-0">Agregar Nueva Tarea</h4>
+                </div>
+                <div class="card-body">
+                    @using (Html.BeginForm("AgregarTarea", "Tareas", FormMethod.Post, new { @class = "row g-3" }))
+                    {
+                        <div class="col-md-5">
+                            <label class="form-label">Nombre de la Tarea</label>
+                            <input type="text" class="form-control" name="nombre" required />
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label">Duración (segundos)</label>
+                            <input type="number" class="form-control" name="duracion" min="1" required />
+                        </div>
+                        <div class="col-md-3 d-flex align-items-end">
+                            <button type="submit" class="btn btn-success w-100">Agregar</button>
+                        </div>
+                    }
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header bg-info text-white">
+                    <h4 class="mb-0">
+                        Cola de Tareas
+                        <span class="badge bg-light text-dark">@Model.Tareas.Count</span>
+                    </h4>
+                </div>
+                <div class="card-body">
+                    @if (Model.Tareas.Count > 0)
+                    {
+                        <table class="table table-striped">
+                            <thead class="table-dark">
+                                <tr>
+                                    <th>#</th>
+                                    <th>Nombre</th>
+                                    <th>Duración</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @for (int i = 0; i < Model.Tareas.Count; i++)
+                                {
+                                    <tr>
+                                        <td>@(i + 1)</td>
+                                        <td>@Model.Tareas[i].nombre</td>
+                                        <td>@Model.Tareas[i].duracion s</td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+
+                        using (Html.BeginForm("Ejecutar", "Tareas", FormMethod.Get))
+                        {
+                            <button type="submit" class="btn btn-primary btn-lg w-100">
+                                Ejecutar y Comparar
+                            </button>
+                        }
+                    }
+                    else
+                    {
+                        <div class="alert alert-warning">
+                            No hay tareas. Agrega algunas para comenzar.
+                        </div>
+                    }
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>

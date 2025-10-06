@@ -1,0 +1,215 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Windows\\Downloads\\ProyectosProgramcionItla\\C#\\Simulaci\u00F3n del Funcionamiento de un Monoprocesador\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{76C4B547-2520-46D0-BC05-EA0150A48A59}|Simulaci\u00F3n del Funcionamiento de un Monoprocesador.csproj|c:\\users\\windows\\downloads\\proyectosprogramcionitla\\c#\\simulaci\u00F3n del funcionamiento de un monoprocesador\\models\\viewmodeles\\monoprocesadorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76C4B547-2520-46D0-BC05-EA0150A48A59}|Simulaci\u00F3n del Funcionamiento de un Monoprocesador.csproj|solutionrelative:models\\viewmodeles\\monoprocesadorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76C4B547-2520-46D0-BC05-EA0150A48A59}|Simulaci\u00F3n del Funcionamiento de un Monoprocesador.csproj|c:\\users\\windows\\downloads\\proyectosprogramcionitla\\c#\\simulaci\u00F3n del funcionamiento de un monoprocesador\\controllers\\tareascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76C4B547-2520-46D0-BC05-EA0150A48A59}|Simulaci\u00F3n del Funcionamiento de un Monoprocesador.csproj|solutionrelative:controllers\\tareascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76C4B547-2520-46D0-BC05-EA0150A48A59}|Simulaci\u00F3n del Funcionamiento de un Monoprocesador.csproj|c:\\users\\windows\\downloads\\proyectosprogramcionitla\\c#\\simulaci\u00F3n del funcionamiento de un monoprocesador\\views\\tareas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{76C4B547-2520-46D0-BC05-EA0150A48A59}|Simulaci\u00F3n del Funcionamiento de un Monoprocesador.csproj|solutionrelative:views\\tareas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76C4B547-2520-46D0-BC05-EA0150A48A59}|Simulaci\u00F3n del Funcionamiento de un Monoprocesador.csproj|c:\\users\\windows\\downloads\\proyectosprogramcionitla\\c#\\simulaci\u00F3n del funcionamiento de un monoprocesador\\views\\tareas\\resultados.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{76C4B547-2520-46D0-BC05-EA0150A48A59}|Simulaci\u00F3n del Funcionamiento de un Monoprocesador.csproj|solutionrelative:views\\tareas\\resultados.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76C4B547-2520-46D0-BC05-EA0150A48A59}|Simulaci\u00F3n del Funcionamiento de un Monoprocesador.csproj|c:\\users\\windows\\downloads\\proyectosprogramcionitla\\c#\\simulaci\u00F3n del funcionamiento de un monoprocesador\\models\\viewmodeles\\tareasviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76C4B547-2520-46D0-BC05-EA0150A48A59}|Simulaci\u00F3n del Funcionamiento de un Monoprocesador.csproj|solutionrelative:models\\viewmodeles\\tareasviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76C4B547-2520-46D0-BC05-EA0150A48A59}|Simulaci\u00F3n del Funcionamiento de un Monoprocesador.csproj|c:\\users\\windows\\downloads\\proyectosprogramcionitla\\c#\\simulaci\u00F3n del funcionamiento de un monoprocesador\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76C4B547-2520-46D0-BC05-EA0150A48A59}|Simulaci\u00F3n del Funcionamiento de un Monoprocesador.csproj|solutionrelative:app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76C4B547-2520-46D0-BC05-EA0150A48A59}|Simulaci\u00F3n del Funcionamiento de un Monoprocesador.csproj|c:\\users\\windows\\downloads\\proyectosprogramcionitla\\c#\\simulaci\u00F3n del funcionamiento de un monoprocesador\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76C4B547-2520-46D0-BC05-EA0150A48A59}|Simulaci\u00F3n del Funcionamiento de un Monoprocesador.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76C4B547-2520-46D0-BC05-EA0150A48A59}|Simulaci\u00F3n del Funcionamiento de un Monoprocesador.csproj|c:\\users\\windows\\downloads\\proyectosprogramcionitla\\c#\\simulaci\u00F3n del funcionamiento de un monoprocesador\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{76C4B547-2520-46D0-BC05-EA0150A48A59}|Simulaci\u00F3n del Funcionamiento de un Monoprocesador.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76C4B547-2520-46D0-BC05-EA0150A48A59}|Simulaci\u00F3n del Funcionamiento de un Monoprocesador.csproj|c:\\users\\windows\\downloads\\proyectosprogramcionitla\\c#\\simulaci\u00F3n del funcionamiento de un monoprocesador\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{76C4B547-2520-46D0-BC05-EA0150A48A59}|Simulaci\u00F3n del Funcionamiento de un Monoprocesador.csproj|solutionrelative:views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Simulaci\u00F3n del Funcionamiento de un Monoprocesador||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76C4B547-2520-46D0-BC05-EA0150A48A59}|Simulaci\u00F3n del Funcionamiento de un Monoprocesador.csproj|c:\\users\\windows\\downloads\\proyectosprogramcionitla\\c#\\simulaci\u00F3n del funcionamiento de un monoprocesador\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TareasController.cs",
+              "DocumentMoniker": "C:\\Users\\Windows\\Downloads\\ProyectosProgramcionItla\\C#\\Simulaci\u00F3n del Funcionamiento de un Monoprocesador\\Controllers\\TareasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TareasController.cs",
+              "ToolTip": "C:\\Users\\Windows\\Downloads\\ProyectosProgramcionItla\\C#\\Simulaci\u00F3n del Funcionamiento de un Monoprocesador\\Controllers\\TareasController.cs",
+              "RelativeToolTip": "Controllers\\TareasController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAQwB0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T15:51:32.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MonoprocesadorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Windows\\Downloads\\ProyectosProgramcionItla\\C#\\Simulaci\u00F3n del Funcionamiento de un Monoprocesador\\Models\\ViewModeles\\MonoprocesadorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModeles\\MonoprocesadorViewModel.cs",
+              "ToolTip": "C:\\Users\\Windows\\Downloads\\ProyectosProgramcionItla\\C#\\Simulaci\u00F3n del Funcionamiento de un Monoprocesador\\Models\\ViewModeles\\MonoprocesadorViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModeles\\MonoprocesadorViewModel.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAmwEQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T15:50:51.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Windows\\Downloads\\ProyectosProgramcionItla\\C#\\Simulaci\u00F3n del Funcionamiento de un Monoprocesador\\Views\\Tareas\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Tareas\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Windows\\Downloads\\ProyectosProgramcionItla\\C#\\Simulaci\u00F3n del Funcionamiento de un Monoprocesador\\Views\\Tareas\\Index.cshtml",
+              "RelativeToolTip": "Views\\Tareas\\Index.cshtml",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAAEEAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T16:09:41.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Resultados.cshtml",
+              "DocumentMoniker": "C:\\Users\\Windows\\Downloads\\ProyectosProgramcionItla\\C#\\Simulaci\u00F3n del Funcionamiento de un Monoprocesador\\Views\\Tareas\\Resultados.cshtml",
+              "RelativeDocumentMoniker": "Views\\Tareas\\Resultados.cshtml",
+              "ToolTip": "C:\\Users\\Windows\\Downloads\\ProyectosProgramcionItla\\C#\\Simulaci\u00F3n del Funcionamiento de un Monoprocesador\\Views\\Tareas\\Resultados.cshtml",
+              "RelativeToolTip": "Views\\Tareas\\Resultados.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T16:11:06.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TareasViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Windows\\Downloads\\ProyectosProgramcionItla\\C#\\Simulaci\u00F3n del Funcionamiento de un Monoprocesador\\Models\\ViewModeles\\TareasViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModeles\\TareasViewModel.cs",
+              "ToolTip": "C:\\Users\\Windows\\Downloads\\ProyectosProgramcionItla\\C#\\Simulaci\u00F3n del Funcionamiento de un Monoprocesador\\Models\\ViewModeles\\TareasViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModeles\\TareasViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T15:50:11.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "C:\\Users\\Windows\\Downloads\\ProyectosProgramcionItla\\C#\\Simulaci\u00F3n del Funcionamiento de un Monoprocesador\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "App_Start\\RouteConfig.cs",
+              "ToolTip": "C:\\Users\\Windows\\Downloads\\ProyectosProgramcionItla\\C#\\Simulaci\u00F3n del Funcionamiento de un Monoprocesador\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T16:41:32.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Windows\\Downloads\\ProyectosProgramcionItla\\C#\\Simulaci\u00F3n del Funcionamiento de un Monoprocesador\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Windows\\Downloads\\ProyectosProgramcionItla\\C#\\Simulaci\u00F3n del Funcionamiento de un Monoprocesador\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T16:08:11.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Windows\\Downloads\\ProyectosProgramcionItla\\C#\\Simulaci\u00F3n del Funcionamiento de un Monoprocesador\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Windows\\Downloads\\ProyectosProgramcionItla\\C#\\Simulaci\u00F3n del Funcionamiento de un Monoprocesador\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T16:34:33.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\Windows\\Downloads\\ProyectosProgramcionItla\\C#\\Simulaci\u00F3n del Funcionamiento de un Monoprocesador\\Views\\Web.config",
+              "RelativeDocumentMoniker": "Views\\Web.config",
+              "ToolTip": "C:\\Users\\Windows\\Downloads\\ProyectosProgramcionItla\\C#\\Simulaci\u00F3n del Funcionamiento de un Monoprocesador\\Views\\Web.config",
+              "RelativeToolTip": "Views\\Web.config",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-05T16:37:08.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Simulaci\u00F3n del Funcionamiento de un Monoprocesador",
+              "DocumentMoniker": "C:\\Users\\Windows\\Downloads\\ProyectosProgramcionItla\\C#\\Simulaci\u00F3n del Funcionamiento de un Monoprocesador\\Simulaci\u00F3n del Funcionamiento de un Monoprocesador.csproj",
+              "RelativeDocumentMoniker": "Simulaci\u00F3n del Funcionamiento de un Monoprocesador.csproj",
+              "ToolTip": "C:\\Users\\Windows\\Downloads\\ProyectosProgramcionItla\\C#\\Simulaci\u00F3n del Funcionamiento de un Monoprocesador\\Simulaci\u00F3n del Funcionamiento de un Monoprocesador.csproj",
+              "RelativeToolTip": "Simulaci\u00F3n del Funcionamiento de un Monoprocesador.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-05T16:00:06.677Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

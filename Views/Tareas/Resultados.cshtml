@@ -1,0 +1,88 @@
+﻿@model Simulación_del_Funcionamiento_de_un_Monoprocesador.Models.ViewModeles.ComparacionResultados
+
+@{
+    ViewBag.Title = "Resultados";
+}
+
+<div class="container mt-4">
+
+    <div class="card mb-4">
+        <div class="card-header bg-primary text-white">
+            <h2 class="mb-0">Resultados de Ejecución</h2>
+        </div>
+    </div>
+
+    <div class="row">
+
+        <div class="col-md-6 mb-4">
+            <div class="card border-warning">
+                <div class="card-header bg-warning">
+                    <h4 class="mb-0">Ejecución Secuencial</h4>
+                </div>
+                <div class="card-body">
+                    <div class="alert alert-warning text-center">
+                        <h3>@Model.ResultadoSecuencial.TiempoEjecucion.ToString("F2") segundos</h3>
+                    </div>
+                    <div class="bg-light p-3" style="max-height: 400px; overflow-y: auto;">
+                        @foreach (var msg in Model.ResultadoSecuencial.Mensajes)
+                        {
+                            <div>@msg</div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 mb-4">
+            <div class="card border-success">
+                <div class="card-header bg-success text-white">
+                    <h4 class="mb-0">Ejecución Paralela</h4>
+                </div>
+                <div class="card-body">
+                    <div class="alert alert-success text-center">
+                        <h3>@Model.ResultadoParalelo.TiempoEjecucion.ToString("F2") segundos</h3>
+                    </div>
+                    <div class="bg-light p-3" style="max-height: 400px; overflow-y: auto;">
+                        @foreach (var msg in Model.ResultadoParalelo.Mensajes)
+                        {
+                            <div>@msg</div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="card border-primary mb-4">
+        <div class="card-header bg-primary text-white">
+            <h3 class="mb-0">Comparación</h3>
+        </div>
+        <div class="card-body">
+            <div class="row text-center">
+                <div class="col-md-4">
+                    <h5>Secuencial</h5>
+                    <h2 class="text-warning">@Model.ResultadoSecuencial.TiempoEjecucion.ToString("F2")s</h2>
+                </div>
+                <div class="col-md-4">
+                    <h5>Paralelo</h5>
+                    <h2 class="text-success">@Model.ResultadoParalelo.TiempoEjecucion.ToString("F2")s</h2>
+                </div>
+                <div class="col-md-4">
+                    <h5>Mejora</h5>
+                    <h2 class="text-primary">@Model.MejoraRendimiento.ToString("F2")%</h2>
+                </div>
+            </div>
+
+            @if (Model.MejoraRendimiento > 0)
+            {
+                <div class="alert alert-success text-center mt-4">
+                    <h4>El procesamiento paralelo fue @Model.MejoraRendimiento.ToString("F2")% más rápido</h4>
+                </div>
+            }
+        </div>
+    </div>
+
+    @Html.ActionLink("Volver", "Index", "Tareas", null, new { @class = "btn btn-primary btn-lg w-100" })
+
+</div>
